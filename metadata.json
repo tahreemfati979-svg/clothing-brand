@@ -1,0 +1,8 @@
+{
+  "name": "Noir Étoile Atelier",
+  "description": "Architectural luxury womenswear storefront featuring curated dresses, tailoring, denim, outerwear, and heritage wear.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
